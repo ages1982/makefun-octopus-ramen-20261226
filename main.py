@@ -1,4 +1,4 @@
-"""Copy the entry image out."""
+"""Copy the entry image out, with a size check."""
 import os, shutil
 
 def main():
